@@ -1,0 +1,4 @@
+aws_region     = "us-east-1"
+instance_type  = "t2.micro"
+server_port    = 8080
+name_prefix    = "day3-web"
